@@ -17,6 +17,8 @@ I built HexaBot to turn a childhood interest in walking robots into a practical 
 
 35-second cut from a longer uncut floor test — forward walking, turns, backward motion, and sidesteps. Also posted on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7530940156749586432/).
 
+More walking footage on YouTube: [Hexapod Walking](https://youtube.com/shorts/0sD3A1svqoc) · [Hexabot v1 walking](https://youtube.com/shorts/WWJuzrPAGSM)
+
 ## What it does
 
 - Walks forward and backward, turns left and right, and sidesteps in both directions.
