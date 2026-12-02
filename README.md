@@ -11,6 +11,12 @@ I built HexaBot to turn a childhood interest in walking robots into a practical 
 
 **Start here:** [Hardware and wiring](docs/hardware.md) · [Software setup](docs/software.md) · [Calibration](docs/calibration.md) · [Test results](docs/testing.md) · [Design and print files](mechanical/README.md)
 
+## See it walk
+
+![HexaBot V1 walking forward](media/hexabot-v1-walking.mp4)
+
+35-second cut from a longer uncut floor test — forward walking, turns, backward motion, and sidesteps. Also posted on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7530940156749586432/).
+
 ## What it does
 
 - Walks forward and backward, turns left and right, and sidesteps in both directions.
@@ -70,7 +76,7 @@ The diagram shows the servo supply path. ESP32 power needs its own compatible re
 | [`scripts/`](scripts/) | Build support, including embedded phone assets |
 | [`mechanical/`](mechanical/) | Editable CAD, 24-part STL delivery, print projects, and mechanical notes |
 | [`docs/`](docs/) | Wiring, calibration, setup, results, and the V2 roadmap |
-| [`media/`](media/) | A small, captioned selection of build photographs and interface/CAD images |
+| [`media/`](media/) | Build photographs, interface/CAD images, and the V1 walking video |
 | [`docs/reports/`](docs/reports/) | Earlier illustrated project reports in PDF and editable Word formats |
 
 ## Build and reproduce
