@@ -1,0 +1,86 @@
+[
+  {
+    "degrees": -15,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0.0,
+      "battery_latch_receiver.002": 0
+    }
+  },
+  {
+    "degrees": -10,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0.0,
+      "battery_latch_receiver.002": 0
+    }
+  },
+  {
+    "degrees": -5,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0.0,
+      "battery_latch_receiver.002": 0
+    }
+  },
+  {
+    "degrees": 0,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0.0,
+      "battery_latch_receiver.002": 0
+    }
+  },
+  {
+    "degrees": 5,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0.0,
+      "battery_latch_receiver.002": 0
+    }
+  },
+  {
+    "degrees": 10,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0.0,
+      "battery_latch_receiver.002": 0
+    }
+  },
+  {
+    "degrees": 15,
+    "max_intersection_mm3": 0.0,
+    "by_fixed_part": {
+      "Bottom with stationary yaw idlers": 0.0,
+      "Lid and 42mm posts": 0.0,
+      "Battery sled engaged": 0.0,
+      "battery_rail_left.002": 0,
+      "battery_rail_right.002": 0,
+      "battery_latch_receiver.002": 0
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "pose": {
+    "femur_degrees": 35,
+    "knee_relative_degrees": 80
+  },
+  "structural_components": 24,
+  "collisions": []
+}

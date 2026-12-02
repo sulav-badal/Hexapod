@@ -1,0 +1,2 @@
+# Desktop USB serial bridge; no Python runtime packages are needed for offline geometry.
+pyserial==3.5

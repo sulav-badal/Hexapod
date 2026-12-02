@@ -1,0 +1,40 @@
+{
+  "source": "Archived R3 Bambu Studio slicing estimates; not measured print time or finished robot mass",
+  "archived_generation_date": null,
+  "curated_on": "2026-12-01",
+  "printer": "Bambu Lab P2S",
+  "nozzle_mm": 0.4,
+  "material": "PLA",
+  "plates": [
+    {
+      "plate": 1,
+      "contents": "Bottom chassis and battery sled",
+      "parts": 2,
+      "seconds": 31106,
+      "grams": 150.55
+    },
+    {
+      "plate": 2,
+      "contents": "Lid, integrated posts, rails and latch receiver",
+      "parts": 4,
+      "seconds": 15533,
+      "grams": 81.4
+    },
+    {
+      "plate": 3,
+      "contents": "Six coxa and six femur links",
+      "parts": 12,
+      "seconds": 73813,
+      "grams": 284.64
+    },
+    {
+      "plate": 4,
+      "contents": "Six tibia links",
+      "parts": 6,
+      "seconds": 28378,
+      "grams": 118.4
+    }
+  ],
+  "total_seconds": 148830,
+  "total_grams": 634.99
+}

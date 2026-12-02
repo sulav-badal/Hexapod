@@ -1,0 +1,56 @@
+[
+  {
+    "part": "battery_rail_left",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 2645.2212051730544
+  },
+  {
+    "part": "battery_rail_right",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 2645.22120523029
+  },
+  {
+    "part": "battery_latch_receiver",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 459.9081528134288
+  },
+  {
+    "part": "bottom_chassis",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 101935.73022238695
+  },
+  {
+    "part": "top_chassis_integrated_standoffs",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 75225.13027552873
+  },
+  {
+    "part": "battery_sled",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 31969.837545552953
+  },
+  {
+    "part": "femur_link",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 19324.29311701322
+  },
+  {
+    "part": "tibia_link",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 13886.664620094569
+  },
+  {
+    "part": "coxa_bracket",
+    "nonmanifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 16567.592451044802
+  }
+]

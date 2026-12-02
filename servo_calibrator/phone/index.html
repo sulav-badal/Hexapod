@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#193e34">
+  <title>Hexa Remote</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header><div class="brand"><span class="hex" aria-hidden="true">⬡</span><div><h1>Hexa <span>Remote</span></h1><p>Your robot, in your hands</p></div></div><span id="connection" class="pill">Connecting…</span></header>
+
+  <section class="connection-card" aria-label="Connection">
+    <div><strong id="control-title">Connect to your robot</strong><p id="control-detail">Join the HexaBot Wi-Fi network, then open 192.168.4.1.</p></div>
+    <button id="claim" class="primary" disabled>Connect controls</button>
+  </section>
+  <p id="notice" class="notice" role="status" aria-live="polite">Checking the connection. No movement starts automatically.</p>
+
+  <section class="controller" aria-label="Movement controls">
+    <div class="section-heading"><h2>Drive</h2><span id="activity">Outputs unknown</span></div>
+    <p id="drive-hint" class="hint">Hold a direction to walk. Release to return to saved neutral and stand.</p>
+    <div class="direction-pad" role="group" aria-label="Direction">
+      <button data-direction="1" aria-pressed="false"><span aria-hidden="true">↶</span>Turn left</button>
+      <button data-direction="0" aria-pressed="false"><span aria-hidden="true">↑</span>Forward</button>
+      <button data-direction="-1" aria-pressed="false"><span aria-hidden="true">↷</span>Turn right</button>
+      <button data-direction="3" aria-pressed="false"><span aria-hidden="true">←</span>Sidestep left</button>
+      <button id="stop" class="stop"><span aria-hidden="true">■</span>STOP</button>
+      <button data-direction="4" aria-pressed="false"><span aria-hidden="true">→</span>Sidestep right</button>
+      <div class="pad-note">Robot’s<br>left / right</div>
+      <button data-direction="2" aria-pressed="false"><span aria-hidden="true">↓</span>Backward</button>
+      <div class="pad-note">Stop<br>releases legs</div>
+    </div>
+    <div class="run-info"><span id="run-time">No cycle limit while held</span><span id="finish-info">Release → stand</span></div>
+    <button id="stand" class="secondary" disabled>Stand at saved neutral</button>
+    <div class="gesture-controls" role="group" aria-label="Gestures">
+      <button id="hello" class="secondary" disabled><span aria-hidden="true">👋</span> Hello<small>Raised foot · 3 waves</small></button>
+      <button id="crouch" class="secondary" aria-pressed="false" disabled><span aria-hidden="true">↕</span> Crouch<small>Hold for up/down · release to stand</small></button>
+    </div>
+    <p class="hint safety">Support the body before Stop. Stop releases the legs; it does not disconnect battery power.</p>
+    <details id="advanced" class="advanced">
+      <summary>Advanced · supported preview</summary>
+      <p class="hint">For a supported check, keep every foot clear. Choose a direction above, then preview one cycle. First engagement can move quickly.</p>
+      <div class="mode-tabs" role="group" aria-label="Run type"><button id="mode-floor" aria-pressed="true">Hold to walk</button><button id="mode-preview" aria-pressed="false">Supported preview</button></div>
+      <p id="gait-info" class="hint">Fast coordinated steps in every direction. Several legs move together.</p>
+      <button id="start" class="primary start" hidden disabled>Preview forward · one cycle</button>
+    </details>
+  </section>
+
+  <section class="status-card" aria-label="Robot status"><details><summary>Robot status</summary><dl><div><dt>Servo boards</dt><dd id="boards">—</dd></div><div><dt>Calibration</dt><dd id="calibration">—</dd></div><div><dt>Control</dt><dd id="owner">—</dd></div></dl></details><p>Keep this page visible and your phone unlocked. Leaving it or losing the connection releases the legs. Reconnecting never restarts movement.</p><button id="release" class="text-button" disabled>Disconnect controls</button></section>
+  <footer>PHONE REMOTE 12.1 <span>Local Wi-Fi · no cloud</span></footer>
+</main>
+</body>
+</html>

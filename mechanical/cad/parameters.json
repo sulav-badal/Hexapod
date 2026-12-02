@@ -1,0 +1,47 @@
+{
+  "revision": 3,
+  "pocket": [
+    23.8,
+    13.3,
+    18.5
+  ],
+  "pocket_is_finished_dimension": true,
+  "pilot": 1.8,
+  "tab_pitch": 27.7,
+  "shaft_from_front": 5.8,
+  "horn_hub_diameter": 7.9,
+  "horn_arm_length": 18.0,
+  "horn_arm_width_assumed": 6.2,
+  "horn_depth": 1.8,
+  "idler_diameter": 3.2,
+  "body_diameter": 154,
+  "internal_spacing": 42,
+  "links": [
+    22,
+    50,
+    70
+  ],
+  "hip_axis_radius": 65,
+  "yaw_link_height": 17,
+  "printer": "Bambu Lab P2S",
+  "nozzle": 0.4,
+  "material": "PLA",
+  "primary_ams": "A4",
+  "backup_ams": null,
+  "backup_identical_user_confirmed": false,
+  "status": "R3 revised parts \u2014 physical fit verification pending",
+  "unverified": [
+    "Horn arm width and servo tab elevation/projection",
+    "PCB mounting patterns",
+    "Actual horn thickness and bearing fit",
+    "Joint swept-volume collision and loaded torque"
+  ],
+  "pocket_center_from_shaft": 5.6,
+  "idler_bearing": "683ZZ 3x7x3",
+  "cable_exit": "paired side notches at both case ends",
+  "source": "Miuzei product drawing linked from manuals.plus B0BWJ26PX2",
+  "horn_cheek_inner": 22.0,
+  "idler_axle_nominal_diameter": 3.0,
+  "gearbox_and_spline_height_from_ear": 15.0,
+  "horn_seating_plane_from_ear": 14.3
+}

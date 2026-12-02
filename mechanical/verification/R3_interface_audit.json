@@ -1,0 +1,194 @@
+[
+  {
+    "check": "coxa_bracket pocket length",
+    "actual": 23.800000190734863,
+    "expected": 23.8,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pocket width",
+    "actual": 13.300000667572021,
+    "expected": 13.3,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket depth",
+    "actual": 18.5,
+    "expected": 18.5,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket body clearance volume",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket cable route -1",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket ear pilot -1",
+    "actual": 1.7999992370605469,
+    "expected": 1.8,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket cable route 1",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket ear pilot 1",
+    "actual": 1.8000030517578125,
+    "expected": 1.8,
+    "passed": true
+  },
+  {
+    "check": "femur_link pocket length",
+    "actual": 23.800003051757812,
+    "expected": 23.8,
+    "passed": true
+  },
+  {
+    "check": "femur_link pocket width",
+    "actual": 13.300000190734863,
+    "expected": 13.3,
+    "passed": true
+  },
+  {
+    "check": "femur_link depth",
+    "actual": 18.5,
+    "expected": 18.5,
+    "passed": true
+  },
+  {
+    "check": "femur_link body clearance volume",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link cable route -1",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link ear pilot -1",
+    "actual": 1.8000030517578125,
+    "expected": 1.8,
+    "passed": true
+  },
+  {
+    "check": "femur_link cable route 1",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link ear pilot 1",
+    "actual": 1.8000030517578125,
+    "expected": 1.8,
+    "passed": true
+  },
+  {
+    "check": "femur_link bearing seat",
+    "actual": 7.199999809265137,
+    "expected": 7.2,
+    "passed": true
+  },
+  {
+    "check": "femur_link shaft/screw access",
+    "actual": 5.5,
+    "expected": 5.5,
+    "passed": true
+  },
+  {
+    "check": "tibia_link bearing seat",
+    "actual": 7.199999809265137,
+    "expected": 7.2,
+    "passed": true
+  },
+  {
+    "check": "tibia_link shaft/screw access",
+    "actual": 5.500001430511475,
+    "expected": 5.5,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pitch -60",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pitch -30",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pitch 0",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pitch 30",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pitch 60",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "coxa_bracket pitch 80",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link pitch -60",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link pitch -30",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link pitch 0",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link pitch 30",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link pitch 60",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "femur_link pitch 80",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  }
+]

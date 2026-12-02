@@ -1,0 +1,149 @@
+{
+  "count": 18,
+  "joints": [
+    {
+      "id": 0,
+      "center": 408,
+      "low": 278,
+      "high": 500,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 1,
+      "center": 312,
+      "low": 152,
+      "high": 397,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 2,
+      "center": 475,
+      "low": 150,
+      "high": 500,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 3,
+      "center": 375,
+      "low": 285,
+      "high": 455,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 4,
+      "center": 280,
+      "low": 150,
+      "high": 490,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 5,
+      "center": 455,
+      "low": 150,
+      "high": 500,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 6,
+      "center": 350,
+      "low": 197,
+      "high": 500,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 7,
+      "center": 330,
+      "low": 150,
+      "high": 425,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 8,
+      "center": 305,
+      "low": 150,
+      "high": 455,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 9,
+      "center": 405,
+      "low": 235,
+      "high": 500,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 10,
+      "center": 260,
+      "low": 150,
+      "high": 400,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 11,
+      "center": 480,
+      "low": 150,
+      "high": 500,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 12,
+      "center": 330,
+      "low": 156,
+      "high": 475,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 13,
+      "center": 250,
+      "low": 150,
+      "high": 500,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 14,
+      "center": 295,
+      "low": 150,
+      "high": 440,
+      "direction": 1,
+      "flags": 15
+    },
+    {
+      "id": 15,
+      "center": 365,
+      "low": 245,
+      "high": 465,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 16,
+      "center": 255,
+      "low": 150,
+      "high": 400,
+      "direction": -1,
+      "flags": 15
+    },
+    {
+      "id": 17,
+      "center": 450,
+      "low": 220,
+      "high": 500,
+      "direction": 1,
+      "flags": 15
+    }
+  ]
+}
