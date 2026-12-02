@@ -5,7 +5,7 @@ These earlier reports document the design process and build history. The publica
 | Edition | PDF | Editable Word |
 | --- | --- | --- |
 | Concise project report — 12 pages | [Read](HexaBot_LinkedIn_Project_Report.pdf) | [Edit](HexaBot_LinkedIn_Project_Report.docx) |
-| Full engineering archive — 33 pages | [Read](HexaBot_Full_Engineering_Report.pdf) | [Edit](HexaBot_Full_Engineering_Report.docx) |
+
 
 ## Status update — December 1, 2026
 
